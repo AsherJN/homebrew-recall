@@ -1,6 +1,6 @@
 cask "recall" do
-  version "1.6.7"
-  sha256 "1b081ebd725968eb4fed06d452c8de37fcb6bc687d9afb9e600c67e7b9dbffe5"
+  version "2.0.0"
+  sha256 "7969a87f956c2b1938961fceb7798898050c409c177156ffeae37e2ef573e3ea"
 
   url "https://github.com/AsherJN/recall/releases/download/v#{version}/Recall-#{version}.dmg"
   name "Recall"
